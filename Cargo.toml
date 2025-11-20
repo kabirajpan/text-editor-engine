@@ -1,8 +1,18 @@
+# Cargo.toml
 [package]
 name = "snowflake-editor"
 version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-crossbeam-channel = "0.5"
-crossbeam-epoch = "0.9"
+egui = "0.27"
+eframe = "0.27"
+rfd = "0.14"
+
+[lib]
+name = "snowflake_editor"
+path = "src/lib.rs"
+
+[[bin]]
+name = "snowflake-editor"
+path = "src/main.rs"
